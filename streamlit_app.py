@@ -15,8 +15,8 @@ st.write(
 name_on_order = st.text_input("Name on your Smoothie:")
 st.write("The name on your Smoothie will be:",name_on_order)
 
-option = st.selectbox("What is your favourite fruit:",('Banana','Strawberries','Peaches'))
-st.write("You selected",option)
+#option = st.selectbox("What is your favourite fruit:",('Banana','Strawberries','Peaches'))
+#st.write("You selected",option)
 
 cnx = st.connection("snowflake")
 session = cnx.session()
